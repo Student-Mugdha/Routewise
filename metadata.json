@@ -1,0 +1,6 @@
+{
+  "name": "RouteWise",
+  "description": "Intelligent payment routing and failure prevention platform for Indian payment gateways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
